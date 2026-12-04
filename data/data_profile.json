@@ -1,0 +1,30 @@
+{
+  "source": "Dingdong-Inc/FreshRetailNet-LT",
+  "source_revision": "dcf724623c45d4b0029521297618eff1a95668ec",
+  "source_sha256": {
+    "train.parquet": "e744c537ed16a8254c50f8456de7c5614866d4d8b6787e3cc3b67be02ea2f1e3",
+    "eval.parquet": "370ca7f995d2a059744e1659eb681e60db694bec2f80a84252426afdd2b6d626"
+  },
+  "basket_source": "Pre-validation screened roster, city_id=0 and first_category_id=15",
+  "evaluation_identities_used_for_roster": true,
+  "evaluation_sales_used_for_roster": false,
+  "target": "Sum of observed normalized daily sales for 240 fixed store-product pairs in city 0 and category 15",
+  "dates": {
+    "first": "2024-04-14",
+    "last": "2025-07-20"
+  },
+  "training_calendar_days": 456,
+  "official_eval_days": 7,
+  "source_rows": 111120,
+  "pairs": 240,
+  "stores": 140,
+  "products": 20,
+  "cities": 1,
+  "first_level_categories": 1,
+  "incomplete_basket_days": 0,
+  "historical_daily_sales_mean": 301.1678815789474,
+  "historical_daily_sales_std": 58.94011037337397,
+  "historical_rows_with_suspect_weather": 0,
+  "historical_days_with_missing_weather_aggregate": 0,
+  "planned_promotion_assumption": "Target-day realized promotion fields proxy known plans."
+}

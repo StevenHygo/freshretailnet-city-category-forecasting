@@ -1,0 +1,26 @@
+{
+  "verified_prediction_rows": 10270,
+  "strict_selection_time": "passed",
+  "official_future_perturbation": "passed",
+  "fixed_city_category_coverage": "passed",
+  "packages": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "pyarrow": "26.0.1",
+    "scikit-learn": "1.9.1",
+    "statsmodels": "0.15.0",
+    "pygam": "0.12.0",
+    "matplotlib": "3.11.2",
+    "nbformat": "5.11.1",
+    "nbclient": "0.11.0"
+  },
+  "executed_notebook_cells": 11,
+  "notebook_errors": 0,
+  "report_links": "passed",
+  "python_language": "English",
+  "report_template": "rendered",
+  "english_publication_content": "passed",
+  "portable_notebook_execution": "11 cells passed",
+  "original_prediction_parity": "passed",
+  "publication_path_scan": "passed"
+}

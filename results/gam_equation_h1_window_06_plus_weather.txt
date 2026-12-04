@@ -1,0 +1,84 @@
+GAM | h=1 day(s) | window_06 | plus_weather
+Fit end: 2025-06-29 | Training rows: 414 | Smoothing penalty: 10
+
+prediction = max(0,  36.0331362736
+    +0.193827338245 * sales_lag_1
+    -0.00474953865267 * sales_lag_2
+    -0.0202462011762 * sales_lag_14
+    +0.0352801928257 * sales_lag_28
+    -0.138216279415 * sales_mean_28
+    +26.8202504224 * weekday_1
+    -7.78517929105 * weekday_2
+    -3.39238134227 * weekday_3
+    +15.8900234537 * weekday_4
+    +45.3580459154 * weekday_5
+    +27.9949012181 * weekday_6
+    +37.5724815544 * holiday_flag
+    +23.5874779038 * trend_years
+    -7.50703010251 * annual_sin_1
+    -6.05638413922 * annual_cos_1
+    -1.22717257852 * annual_sin_2
+    +2.12036457127 * annual_cos_2
+    +259.735260107 * mean_discount_depth
+    +7.2121598274 * activity_share
+    +1.20066616259 * precpt_at_origin
+    +0.628635350523 * avg_humidity_at_origin
+    +7.64749396078 * avg_wind_level_at_origin
+    + f_sales_lag_7(sales_lag_7)
+    + f_sales_mean_7(sales_mean_7)
+    + f_promotion_share(promotion_share)
+    + f_avg_temperature_at_origin(avg_temperature_at_origin)
+)
+
+Each f(x) is the dot product of its coefficients and the non-periodic
+B-spline basis at x. Inputs and basis bounds are in original units.
+
+f_sales_lag_7(x) = [55.9073887841, 37.5909826144, 20.7759019796, 15.4806104169, 19.187146774, 23.4963582311] @ B(x)
+    B: 6 basis functions, degree 3, bounds [73.34, 491.47]
+
+f_sales_mean_7(x) = [-91.8268775497, -37.3991835967, 16.6746116002, 61.5051900096, 95.3593603962, 128.12527596] @ B(x)
+    B: 6 basis functions, degree 3, bounds [153.398571429, 379.121857143]
+
+f_promotion_share(x) = [0.447153597459, 10.635282385, 21.1456261487, 31.8409346777, 46.4084623021, 61.9609341687] @ B(x)
+    B: 6 basis functions, degree 3, bounds [0.125, 0.8625]
+
+f_avg_temperature_at_origin(x) = [27.7046908319, 24.5150765127, 22.614803788, 23.631917915, 31.9464275231, 42.0254735519] @ B(x)
+    B: 6 basis functions, degree 3, bounds [3.63733333333, 32.7097083333]
+
+Missing inputs use these medians from the fitting window:
+    sales_lag_1: 289.005
+    sales_lag_2: 289.005
+    sales_lag_7: 289.005
+    sales_lag_14: 288.285
+    sales_lag_28: 287.6905
+    sales_mean_7: 296.189071429
+    sales_mean_28: 297.666607143
+    weekday_1: 0
+    weekday_2: 0
+    weekday_3: 0
+    weekday_4: 0
+    weekday_5: 0
+    weekday_6: 0
+    holiday_flag: 0
+    trend_years: 0.642039193139
+    annual_sin_1: 0.150986766727
+    annual_cos_1: -0.201780134395
+    annual_sin_2: -0.185796737051
+    annual_cos_2: 0.131890381447
+    promotion_share: 0.445833333333
+    mean_discount_depth: 0.0295770833333
+    activity_share: 0.0875
+    avg_temperature_at_origin: 21.6891041667
+    precpt_at_origin: 1.758325
+    avg_humidity_at_origin: 71.7263333333
+    avg_wind_level_at_origin: 2.2423125
+
+Worked forecast for 2025-06-30
+    Forecast origin: 2025-06-29
+    Intercept + linear terms: 180.387918435
+    f_sales_lag_7(334.65) = +17.151654479
+    f_sales_mean_7(359.055429) = +86.224397433
+    f_promotion_share(0.641666667) = +33.790372386
+    f_avg_temperature_at_origin(29.513) = +29.335873155
+    Forecast = 346.890215888
+    Target-day promotion fields stand in for plans known at the origin.
